@@ -1,0 +1,22 @@
+Yearly cost in $ billion, 99% clean, 11 regions
+battery year case        own model   PyPSA    gap
+4       2019 SE-TX@20       435.33   435.33 -0.000%
+4       2019 TX-MISO@20     436.35   436.35 -0.000%
+4       2019 base           451.94   451.94 -0.000%
+4       2020 SE-TX@20       431.95   431.95 -0.000%
+4       2020 TX-MISO@20     434.27   434.27 -0.000%
+4       2020 base           452.86   452.86 -0.000%
+4       2021 SE-TX@20       490.47   490.62 +0.030%
+4       2021 TX-MISO@20     493.72   493.87 +0.030%
+4       2021 base           506.25   506.39 +0.028%
+4       2022 SE-TX@20       453.12   453.16 +0.010%
+4       2022 TX-MISO@20     453.70   453.74 +0.009%
+4       2022 base           470.83   470.87 +0.009%
+M       2019 base           381.94   383.95 +0.526%
+M       2020 SE-TX@20       373.18   373.21 +0.008%
+M       2020 base           385.01   385.04 +0.007%
+M       2021 SE-TX@20       405.90   406.96 +0.261%
+M       2021 base           412.38   413.44 +0.259%
+Saving from SE-TX@20, battery 4, average of [2019, 2020, 2021, 2022]: own 17.75, PyPSA 17.75
+Saving from TX-MISO@20, battery 4, average of [2019, 2020, 2021, 2022]: own 15.96, PyPSA 15.95
+Saving from SE-TX@20, battery M, average of [2020, 2021]: own 9.16, PyPSA 9.16
