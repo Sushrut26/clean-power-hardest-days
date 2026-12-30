@@ -10,7 +10,7 @@ Sushrut Khirwadkar directed the project. Claude, an AI model made by Anthropic, 
 
 1. Get to about 90% clean first. Going from 90% to 100% multiplies the cost by 2.5 to 4.
 2. Keep gas plants for the hard weeks, plus some spares.
-3. Ask data centers to pause in the worst hours.
+3. Ask data centers to turn down in the worst hours. Using 25% less for up to 88 hours a year makes one 4 to 7% cheaper to power.
 4. Join the regions. The best big new line runs from Texas to the Southeast.
 5. Decide on long batteries and nuclear last.
 
@@ -37,7 +37,9 @@ Replace `base` with `SE-TX@20` to add a 20 GW line from Texas to the Southeast. 
 One grid at a time, every clean share (yearly cost in dollars per MWh is the fifth column):
 
     gcc -O3 -march=native -o grid model/dc.c -lm
-    PR=$(python3 -c "import sys;sys.path.insert(0,'model');import prices as P;print(P.env(['Texas (ERCOT)']))") ./grid Texas "Texas (ERCOT):1" 0
+    PR=$(python3 -c "import sys;sys.path.insert(0,'model');import prices as P;print(P.env(['Texas (ERCOT)']))") ./grid Texas "Texas (ERCOT):1" 0 > my-grid.txt
+
+To add a data center, change the last `0` to `1` and put `DEPTH=0.25` before `./grid` (it may give up at most 25% of its power in any hour; `1` lets it drop to zero).
 
 ## What is here
 
@@ -45,9 +47,13 @@ One grid at a time, every clean share (yearly cost in dollars per MWh is the fif
 - `model/link6.py`, `model/exam.py`: size a plan on three weather years, then run it through a fourth
 - `model/ops.py`: run a grid day by day with only a few days of forecast
 - `model/verify_pypsa.py`: the independent rebuild
-- `model/dc.c`: one grid at a time, with or without a data center that can pause
+- `model/dc.c`: one grid at a time, with or without a data center that can turn down (`DEPTH` sets how far)
 - `results/`: the results behind the published numbers, and the PyPSA check
 - `DATA.md`: where every input comes from, and its license
+
+## Corrections
+
+- 29 December 2026: the first version said data centers that "pause" for up to 88 hours a year cost 17 to 26% less to power. That assumed they can drop to zero. Real tests so far are closer to a 25% cut, which saves 4 to 7%. Both are now in `results/data-center-cuts.txt`.
 
 ## License
 
