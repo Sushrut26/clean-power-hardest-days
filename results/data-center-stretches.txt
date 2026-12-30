@@ -1,0 +1,9 @@
+How long each turn-down lasts: 25% cut, 88 hours a year on average, 99% clean, data center equal to 3% of demand, weather of 2007 to 2023.
+
+Texas (ERCOT): 88 h/yr, typical run 3 h, longest 32 h, worst year 205 h, years with none 0 of 17, share of hours in runs over 3h 78%
+PJM (mid-Atlantic): 88 h/yr, typical run 3 h, longest 32 h, worst year 167 h, years with none 0 of 17, share of hours in runs over 3h 74%
+MISO (Midwest to Louisiana): 88 h/yr, typical run 4 h, longest 22 h, worst year 163 h, years with none 0 of 17, share of hours in runs over 3h 80%
+SPP (Great Plains): 88 h/yr, typical run 3 h, longest 42 h, worst year 281 h, years with none 0 of 17, share of hours in runs over 3h 79%
+California (CAISO): 88 h/yr, typical run 3 h, longest 18 h, worst year 176 h, years with none 0 of 17, share of hours in runs over 3h 77%
+New York (NYISO): 88 h/yr, typical run 4 h, longest 26 h, worst year 211 h, years with none 0 of 17, share of hours in runs over 3h 86%
+New England (ISO-NE): 88 h/yr, typical run 4 h, longest 29 h, worst year 278 h, years with none 0 of 17, share of hours in runs over 3h 87%

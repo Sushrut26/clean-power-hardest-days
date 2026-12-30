@@ -8,7 +8,7 @@ These are the claims that matter most, how each was tested, and where we think i
 | With cheap 100-hour batteries that falls to between $7 and $13 billion | Three storage prices | Storage prices are forecasts. A 20-year life is our assumption |
 | Every plan has blackouts in a weather year it has never seen, unless it has spare gas plants | Four plans, each tested on the year left out | Only four years. Gas plants never fail in the model, but many did in February 2021 |
 | Going from 90% to 100% clean multiplies the cost by 2.5 to 4 | Seven grids, 17 weather years, checked against an exact optimizer | Build costs are official estimates. Recent projects cost more |
-| A data center that uses 25% less for up to 88 hours a year costs 4 to 7% less to power. If it could drop to zero: 17 to 26% | Seven grids at 99% clean, solved with and without it, at three cut depths | How deep and how long can real sites cut in a multi-day winter shortage? The best public test we found was 25% for three hours. On-site batteries and generators are not priced |
+| A data center that uses 25% less for an average of 88 hours a year costs 4 to 7% less to power. If it could drop to zero: 17 to 26% | Seven grids at 99% clean, solved with and without it, at three cut depths | How deep and how long can real sites cut in a multi-day winter shortage? The best public test we found was 25% for three hours. Here a typical stretch is 3 to 4 hours, but the longest are 18 to 42 (`results/data-center-stretches.txt`). On-site batteries and generators are not priced |
 
 ## Modelling choices worth arguing with
 

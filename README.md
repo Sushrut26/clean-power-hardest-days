@@ -10,7 +10,7 @@ Sushrut Khirwadkar directed the project. Claude, an AI model made by Anthropic, 
 
 1. Get to about 90% clean first. Going from 90% to 100% multiplies the cost by 2.5 to 4.
 2. Keep gas plants for the hard weeks, plus some spares.
-3. Ask data centers to turn down in the worst hours. Using 25% less for up to 88 hours a year makes one 4 to 7% cheaper to power.
+3. Ask data centers to turn down in the worst hours. Using 25% less for an average of 88 hours a year makes one 4 to 7% cheaper to power.
 4. Join the regions. The best big new line runs from Texas to the Southeast.
 5. Decide on long batteries and nuclear last.
 
