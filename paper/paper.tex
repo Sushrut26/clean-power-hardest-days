@@ -1,0 +1,100 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,graphicx,booktabs,caption,amsmath,float}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{figures/}}
+\captionsetup{font=small,labelfont=bf}
+\title{Clean power's hardest days:\\ lines, spare plants and flexible data centers\\ in a 99\% clean US grid}
+\author{Sushrut Khirwadkar\\ \small Indianapolis, Indiana}
+\date{Preprint, December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+\noindent A few weeks each year of weak sun and wind set much of the cost of a clean power system. We study how the lower 48 US states could get through them, using least-cost capacity expansion models with up to 17 years of hourly weather. In an 11-region model at 99\% clean power with 4-hour batteries, a 20\,GW line from Texas to the Southeast saves \$17.8 billion a year net of its cost, averaged over 2019--2022; the saving falls to \$7--13 billion with cheap 100-hour storage. Every plan sized on three weather years has blackouts in the fourth unless it holds spare gas capacity. Spares of 20\% of regional peak demand suffice if plants never fail, but if half of Texas gas fails for six days, as in February 2021, about 80\% is needed. A data center able to cut its draw by 25\% for an average 88 hours a year is 4--7\% cheaper to power. These are screening results from a simplified model, intended to show which assumptions matter.
+\end{abstract}
+
+\section{Introduction}
+Wind, solar and batteries are cheap ways to supply most hours of the year. The difficulty lies in the remainder: long, calm, dark or very cold spells. This paper asks four questions about those spells. What does each further step toward a fully clean supply cost? Which new transmission line is worth the most? How much backup is needed when the coming year is not one of the planned years, and when plants fail? How much does flexibility in a large new load, such as a data center, reduce the cost of serving it?
+
+Recent work by Norris et al.~\cite{norris} showed that US balancing areas could absorb large new loads if those loads accept brief curtailment. We ask a related but different question: the cost of \emph{building} supply for such a load in a mostly clean system, for several depths of curtailment.
+
+\section{Data and method}
+\subsection{Data}
+Hourly US wind, solar and demand for 2007--2023 are adapted from Phillips~\cite{phillips}. Western regions use measured EIA-930 output. Build costs follow the EIA Annual Energy Outlook 2026~\cite{aeo}. Existing transfer limits come from the NERC Interregional Transfer Capability Study~\cite{nerc}; reactors and dams from EIA-860. Storage costs for 100-hour batteries use the low and mid cases of Levin et al.~\cite{levin}. New line costs follow MISO's HVDC assessment~\cite{miso} with 30\% added distance for routing. All inputs and their terms are listed in \texttt{DATA.md} in the repository.
+
+\subsection{Models}
+Three models are used.
+
+\textbf{Network model.} A linear program over 11 regions chooses solar, wind, battery and gas capacity to minimize annual cost, subject to hourly balance in three-hour steps, existing lines, existing reactors and dams (as steady output) and a required clean share. It is solved with HiGHS~\cite{highs}. A new line is added at a fixed size and the cost compared with the case without it. In these tests each region must reach the clean share on its own.
+
+\textbf{Operating model.} A finished plan is run day by day with only a few days of weather visible. For the surprise-year test, capacity is sized on three of the years 2019--2022 and then run through the fourth, with five days of forecast and 99\% clean measured nationally. Spare gas capacity is added as a share $m$ of each region's peak demand. No other capacity can be added.
+
+\textbf{Single-grid model.} A fast search over one grid at a time gives the cost at each clean share, and the cost of serving a data center that draws constant power except when it turns down. In any hour it may give up at most a share $\delta$ of its draw. Turn-down hours are counted at the full cut, so smaller cuts can last longer, and they are applied to the deepest shortages first.
+
+All plans are greenfield apart from the existing reactors, dams and lines. The cost of capital is 6\%; solar and wind are paid off over 25 years and 4-hour batteries over 15.
+
+\subsection{Gas plant failures}
+Murphy, Sowell and Apt~\cite{murphy} report that unavailability of gas plants in PJM rises from roughly 2--5\% in mild weather to 15--20\% at $-15^{\circ}$C. About 52\% of Texas gas capacity was out at the worst point in February 2021~\cite{sp}. We did not have hourly temperatures for every region, so we test calendar-based cases: 5\% out all year; 20\% out from December to February; and half of Texas gas out on 14--19 February 2021.
+
+\section{Results}
+\subsection{The last steps cost the most}
+Figure~\ref{fig:clean} shows the cost per MWh at each clean share. Going from 90\% to 100\% multiplies cost by 2.5 to 4.1 for each of the seven US grids taken singly, and by 2.3 when the seven are joined.
+
+\begin{figure}[H]\centering\includegraphics[width=.66\linewidth]{cost_of_clean}
+\caption{Cost of power by clean share, single-grid model.}\label{fig:clean}\end{figure}
+
+\subsection{A line from Texas to the Southeast}
+With 4-hour batteries, 20\,GW from Texas to the Southeast saves \$17.8 billion a year, more than the other 20\,GW lines tested. Long-duration storage does part of the same job, so the saving falls as it gets cheaper (Figure~\ref{fig:line}).
+
+\begin{figure}[H]\centering\includegraphics[width=.66\linewidth]{line_saving}
+\caption{Net yearly saving from a 20\,GW Texas--Southeast line at 99\% clean, mean of 2019--2022, by storage option.}\label{fig:line}\end{figure}
+
+\subsection{Years the plan has not seen}
+Without spare capacity every plan has blackouts in its test year. With 4-hour batteries and no plant failures, spares of 10\% cover every year except 2021, and 20\% covers that too. Table~\ref{tab:fail} and Figure~\ref{fig:spares} add failures. With 20\% spares, the freeze leaves 19\,GWh unserved if 5\% of gas plants are out and 742\,GWh if half of Texas gas is out. Closing the second gap needs about 50\,GW of additional Texas gas capacity, at \$4.4 billion a year. Winter-proofing is worthwhile if it costs less; we have not estimated its cost. With 10\% spares in the half-failed case, the Texas--Southeast line reduces the shortfall from 1{,}090 to 460\,GWh.
+
+\begin{table}[H]\centering
+\caption{Tested spare capacity (in steps of 5 points, 10 above 60\%) that removes all blackouts.}\label{tab:fail}
+\begin{tabular}{lcc}\toprule
+Gas plants out of action & Ordinary years & 2021 freeze too\\\midrule
+None & 10\% & 20\%\\
+5\%, all year & 15\% & 25\%\\
+20\%, all winter & 15\% & 35\%\\
+Half of Texas, six days (plus 5\%) & 15\% & 80\%\\\bottomrule
+\end{tabular}\end{table}
+
+\begin{figure}[H]\centering\includegraphics[width=.66\linewidth]{spares}
+\caption{Demand not served in the 2021 test year against spare capacity, 4-hour batteries.}\label{fig:spares}\end{figure}
+
+\subsection{Data centers that turn down}
+At 99\% clean and an average of 88 hours a year, a 25\% cut lowers the cost of powering a data center by 4--7\%, a 50\% cut by 8--13\% and a full disconnection by 17--26\% (Figure~\ref{fig:dc}). At a 25\% cut the typical stretch lasts 3--4 hours, but the longest last 18--42 hours. A public test in Phoenix achieved a 25\% cut for three hours~\cite{emerald}, well short of the longest stretches. On-site batteries and generators are not priced.
+
+\begin{figure}[H]\centering\includegraphics[width=.74\linewidth]{data_center}
+\caption{Reduction in the cost of serving a data center, by depth of cut, 99\% clean, 88 hours a year on average.}\label{fig:dc}\end{figure}
+
+\section{Checks}
+The network model was rebuilt independently in PyPSA~\cite{pypsa} from the same inputs. All 12 annual costs with 4-hour batteries agree within 0.04\%, and the mean Texas--Southeast saving is \$17.8 billion in both. Five cases with 100-hour storage differ by up to 0.6\%, ours lower, probably because our storage starts the year full at no cost. This checks the implementation, not the inputs or assumptions. The operating and surprise-year tests were not rebuilt.
+
+\section{Limitations}
+Each region is a single point. Existing gas, solar and wind plants are left out. The Southeast wind record rests on a small sample of sites. Only four years are used for the line and surprise-year tests. Failures follow the calendar rather than temperature, which probably makes the all-winter case too harsh; wind, solar and fuel-supply failures are not modelled separately. Demand growth, hydro flexibility, hydrogen and future climate are omitted. Build costs are official estimates and recent projects have cost more. The results compare options and are not an engineering or investment plan.
+
+\section{Data and code availability}
+Code, data and results: \url{https://github.com/Sushrut26/clean-power-hardest-days}. Interactive version: \url{https://claude.ai/artifact/V2wZjsWLpn5VA6txUivSxJ}.
+
+\section*{Use of AI}
+The author chose and directed the project. Claude, an AI model made by Anthropic, wrote the code, ran the models, made the figures and drafted the text. The work has not been peer reviewed.
+
+\begin{thebibliography}{99}\small
+\bibitem{norris} T. H. Norris, T. Profeta, D. Patino-Echeverri and A. Cowie-Haskell (2025). \emph{Rethinking Load Growth}. Nicholas Institute, Duke University. \url{https://hdl.handle.net/10161/32077}
+\bibitem{phillips} C. Phillips (2026). wxdata-notebooks. \url{https://github.com/charliephillips4201/wxdata-notebooks}
+\bibitem{aeo} US Energy Information Administration (2026). \emph{Annual Energy Outlook 2026}, Electricity Market Module assumptions. \url{https://www.eia.gov/outlooks/aeo/assumptions/pdf/EMM_Assumptions.pdf}
+\bibitem{nerc} North American Electric Reliability Corporation (2024). \emph{Interregional Transfer Capability Study}.
+\bibitem{levin} T. Levin et al. (2026). Deployment pathways for long-duration energy storage. \emph{iScience} 29, 116019. \url{https://doi.org/10.1016/j.isci.2026.116019}
+\bibitem{miso} MISO (2025). HVDC Impact Assessment workshop whitepaper. \url{https://cdn.misoenergy.org/20251216%20HVDC%20Impact%20Assessment%20Workshop%20Whitepaper731714.pdf}
+\bibitem{highs} Q. Huangfu and J. A. J. Hall (2018). Parallelizing the dual revised simplex method. \emph{Mathematical Programming Computation} 10, 119--142.
+\bibitem{murphy} S. Murphy, F. Sowell and J. Apt (2019). A time-dependent model of generator failures and recoveries captures correlated events and quantifies temperature dependence. \emph{Applied Energy} 253, 113513.
+\bibitem{sp} S\&P Global Commodity Insights (24 February 2021). ERCOT lost almost half of generation capacity in storm.
+\bibitem{emerald} P. Colangelo et al. (2025). Turning AI data centers into grid-interactive assets: results from a field demonstration in Phoenix, Arizona. arXiv:2507.00909.
+\bibitem{pypsa} T. Brown, J. H\"orsch and D. Schlachtberger (2018). PyPSA: Python for Power System Analysis. \emph{Journal of Open Research Software} 6(1), 4.
+\end{thebibliography}
+\end{document}

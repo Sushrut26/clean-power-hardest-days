@@ -1,6 +1,6 @@
-# Please try to break this
+# Claims and how they were tested
 
-These are the claims that matter most, how each was tested, and where we think it is weakest.
+The claims that matter most, how each was tested, and where each is weakest.
 
 | Claim | Tested by | Where to push |
 | --- | --- | --- |
