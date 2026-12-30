@@ -9,3 +9,4 @@
 | Build costs | [EIA Annual Energy Outlook 2026](https://www.eia.gov/Outlooks/Aeo/assumptions/pdf/EMM_Assumptions.pdf) | US government data | As numbers in the code |
 | Hourly weather for 40 countries | [Tong et al. 2021](https://github.com/Dantong2021/Geophysical_constraints) | The paper is CC BY 4.0. The data repository has no license file | Not in this folder. The interactive page uses it |
 | Offshore wind | Columbia University, [SECTR-NY](https://github.com/SEL-Columbia/sectr-ny) and [wind-reliability](https://github.com/SEL-Columbia/wind-reliability) | No license stated | No. Only our own cost results use it |
+| Gas plant failure rates by temperature | Murphy, Sowell and Apt 2019 (doi 10.1016/j.apenergy.2019.113513), read from the national lab model [ReEDS](https://github.com/ReEDS-Model/ReEDS) | BSD 3-Clause (ReEDS) | No, used to choose the scenarios |

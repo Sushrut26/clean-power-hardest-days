@@ -9,7 +9,7 @@ Sushrut Khirwadkar directed the project. Claude, an AI model made by Anthropic, 
 ## What it finds
 
 1. Get to about 90% clean first. Going from 90% to 100% multiplies the cost by 2.5 to 4.
-2. Keep gas plants for the hard weeks, plus some spares.
+2. Keep gas plants for the hard weeks, plus some spares, and make sure they work in the cold.
 3. Ask data centers to turn down in the worst hours. Using 25% less for an average of 88 hours a year makes one 4 to 7% cheaper to power.
 4. Join the regions. The best big new line runs from Texas to the Southeast.
 5. Decide on long batteries and nuclear last.
@@ -34,6 +34,10 @@ Replace `base` with `SE-TX@20` to add a 20 GW line from Texas to the Southeast. 
     cd model && ./verify.sh ../data/east ../data/south ../data/fleet.nuc ../my-check.txt 4 base SE-TX@20 TX-MISO@20 && cd ..
     python3 model/compare.py results/lines-4hour.txt my-check.txt report.txt
 
+The surprise-year test with half of Texas gas out in the February 2021 freeze (expect `short_gwh` 741.5, then 0 with 50 GW more in Texas; under a minute):
+
+    python3 model/cold.py data/east data/south data/fleet.nuc results/plans-4hour.txt my-cold.txt 5 .7 0 1 freeze 2021 0.2 0,50
+
 One grid at a time, every clean share (yearly cost in dollars per MWh is the fifth column):
 
     gcc -O3 -march=native -o grid model/dc.c -lm
@@ -45,6 +49,7 @@ To add a data center, change the last `0` to `1` and put `DEPTH=0.25` before `./
 
 - `model/link4.py`: 11 regions, priced power lines, existing lines, reactors and dams, long batteries
 - `model/link6.py`, `model/exam.py`: size a plan on three weather years, then run it through a fourth
+- `model/cold.py`: the same surprise years, with some gas plants broken down
 - `model/ops.py`: run a grid day by day with only a few days of forecast
 - `model/verify_pypsa.py`: the independent rebuild
 - `model/dc.c`: one grid at a time, with or without a data center that can turn down (`DEPTH` sets how far)

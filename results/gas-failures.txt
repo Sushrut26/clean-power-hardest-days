@@ -1,0 +1,195 @@
+Surprise years with gas plants out of action. Each entry is spare share:GWh short. "+5" means 5 GW more gas plants in Texas only.
+everyday = 5% out always; cold = 20% out December to February; freeze = half of Texas gas out 14 to 19 February 2021 (plus everyday); coldfreeze = both.
+
+== 4-hour batteries
+none       2019 first clean at spare,TX extra GW (0.05, 0.0) | 0:331 0.05:0 0.1:0 0.15:0 0.2:0 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+none       2020 first clean at spare,TX extra GW (0.1, 0.0) | 0:1156 0.05:346 0.1:0 0.15:0 0.2:0 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+none       2021 first clean at spare,TX extra GW (0.2, 0.0) | 0:617 0.05:321 0.1:129 0.15:40 0.2:0 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+none       2022 first clean at spare,TX extra GW (0.1, 0.0) | 0:546 0.05:198 0.1:0 0.15:0 0.2:0 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+everyday   2019 first clean at spare,TX extra GW (0.05, 0.0) | 0:470 0.05:0 0.1:0 0.15:0 0.2:0 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+everyday   2020 first clean at spare,TX extra GW (0.1, 0.0) | 0:1403 0.05:530 0.1:0 0.15:0 0.2:0 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+everyday   2021 first clean at spare,TX extra GW (0.25, 0.0) | 0:770 0.05:395 0.1:201 0.15:61 0.2:19 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+everyday   2022 first clean at spare,TX extra GW (0.15, 0.0) | 0:602 0.05:234 0.1:23 0.15:0 0.2:0 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+cold       2019 first clean at spare,TX extra GW (0.1, 0.0) | 0:1020 0.05:74 0.1:0 0.15:0 0.2:0 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+cold       2020 first clean at spare,TX extra GW (0.15, 0.0) | 0:2394 0.05:1112 0.1:460 0.15:0 0.2:0 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+cold       2021 first clean at spare,TX extra GW (0.35, 0.0) | 0:1365 0.05:706 0.1:433 0.15:277 0.2:136 0.25:50 0.3:16 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+cold       2022 first clean at spare,TX extra GW (0.15, 0.0) | 0:684 0.05:321 0.1:23 0.15:0 0.2:0 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+freeze     2021 first clean at spare,TX extra GW (0.8, 0.0) | 0:1866 0.05:1334 0.1:1090 0.15:906 0.2:742 0.25:602 0.3:506 0.35:411 0.4:323 0.45:234 0.5:146 0.6:44 0.7:2 0.8:0 1:0
+coldfreeze 2021 first clean at spare,TX extra GW (0.8, 0.0) | 0:2209 0.05:1530 0.1:1123 0.15:906 0.2:742 0.25:602 0.3:506 0.35:411 0.4:323 0.45:234 0.5:146 0.6:44 0.7:2 0.8:0 1:0
+  none      spare 0.00 years with blackouts [2019, 2020, 2021, 2022] avg GWh 663 gas GW 192 cost 478.5 where [['NY:6h', 'NW:57h', 'SW:21h'], ['MISO:33h', 'PJM:9h', 'SPP:6h', 'SE:9h'], ['TX:27h', 'SPP:42h'], ['CA:36h', 'FL:12h']]
+  none      spare 0.05 years with blackouts [2020, 2021, 2022] avg GWh 216 gas GW 232 cost 482.4 where [[], ['MISO:15h'], ['TX:24h', 'SPP:6h'], ['CA:30h']]
+  none      spare 0.10 years with blackouts [2021] avg GWh 32 gas GW 272 cost 486.3 where [[], [], ['TX:15h'], []]
+  none      spare 0.15 years with blackouts [2021] avg GWh 10 gas GW 311 cost 490.2 where [[], [], ['TX:3h'], []]
+  none      spare 0.20 years with blackouts [] avg GWh 0 gas GW 351 cost 494.0 where [[], [], [], []]
+  none      spare 0.25 years with blackouts [] avg GWh 0 gas GW 391 cost 497.9 where [[], [], [], []]
+  none      spare 0.30 years with blackouts [] avg GWh 0 gas GW 430 cost 501.8 where [[], [], [], []]
+  none      spare 0.35 years with blackouts [] avg GWh 0 gas GW 470 cost 505.7 where [[], [], [], []]
+  none      spare 0.40 years with blackouts [] avg GWh 0 gas GW 509 cost 509.5 where [[], [], [], []]
+  none      spare 0.45 years with blackouts [] avg GWh 0 gas GW 549 cost 513.4 where [[], [], [], []]
+  none      spare 0.50 years with blackouts [] avg GWh 0 gas GW 589 cost 517.3 where [[], [], [], []]
+  none      spare 0.60 years with blackouts [] avg GWh 0 gas GW 668 cost 525.0 where [[], [], [], []]
+  none      spare 0.70 years with blackouts [] avg GWh 0 gas GW 747 cost 532.8 where [[], [], [], []]
+  none      spare 0.80 years with blackouts [] avg GWh 0 gas GW 826 cost 540.5 where [[], [], [], []]
+  none      spare 1.00 years with blackouts [] avg GWh 0 gas GW 985 cost 556.0 where [[], [], [], []]
+  everyday  spare 0.00 years with blackouts [2019, 2020, 2021, 2022] avg GWh 811 gas GW 192 cost 478.5 where [['NY:6h', 'NW:72h', 'SW:24h'], ['MISO:33h', 'PJM:15h', 'SPP:9h', 'SE:12h'], ['TX:42h', 'SPP:51h'], ['CA:51h', 'FL:15h']]
+  everyday  spare 0.05 years with blackouts [2020, 2021, 2022] avg GWh 290 gas GW 232 cost 482.4 where [[], ['MISO:27h'], ['TX:21h', 'SPP:9h'], ['CA:42h']]
+  everyday  spare 0.10 years with blackouts [2021, 2022] avg GWh 56 gas GW 272 cost 486.3 where [[], [], ['TX:18h'], ['CA:9h']]
+  everyday  spare 0.15 years with blackouts [2021] avg GWh 15 gas GW 311 cost 490.2 where [[], [], ['TX:9h'], []]
+  everyday  spare 0.20 years with blackouts [2021] avg GWh 5 gas GW 351 cost 494.0 where [[], [], ['TX:3h'], []]
+  everyday  spare 0.25 years with blackouts [] avg GWh 0 gas GW 391 cost 497.9 where [[], [], [], []]
+  everyday  spare 0.30 years with blackouts [] avg GWh 0 gas GW 430 cost 501.8 where [[], [], [], []]
+  everyday  spare 0.35 years with blackouts [] avg GWh 0 gas GW 470 cost 505.7 where [[], [], [], []]
+  everyday  spare 0.40 years with blackouts [] avg GWh 0 gas GW 509 cost 509.5 where [[], [], [], []]
+  everyday  spare 0.45 years with blackouts [] avg GWh 0 gas GW 549 cost 513.4 where [[], [], [], []]
+  everyday  spare 0.50 years with blackouts [] avg GWh 0 gas GW 589 cost 517.3 where [[], [], [], []]
+  everyday  spare 0.60 years with blackouts [] avg GWh 0 gas GW 668 cost 525.0 where [[], [], [], []]
+  everyday  spare 0.70 years with blackouts [] avg GWh 0 gas GW 747 cost 532.8 where [[], [], [], []]
+  everyday  spare 0.80 years with blackouts [] avg GWh 0 gas GW 826 cost 540.5 where [[], [], [], []]
+  everyday  spare 1.00 years with blackouts [] avg GWh 0 gas GW 985 cost 556.0 where [[], [], [], []]
+  cold      spare 0.00 years with blackouts [2019, 2020, 2021, 2022] avg GWh 1366 gas GW 192 cost 478.5 where [['NY:9h', 'CA:36h', 'NW:123h', 'SW:33h', 'FL:3h'], ['MISO:33h', 'NE:9h', 'PJM:51h', 'SPP:12h', 'SE:15h'], ['TX:66h', 'NE:12h', 'NY:12h', 'SPP:81h', 'NW:3h'], ['CA:48h', 'FL:18h']]
+  cold      spare 0.05 years with blackouts [2019, 2020, 2021, 2022] avg GWh 553 gas GW 232 cost 482.4 where [['NW:15h'], ['MISO:30h', 'PJM:6h', 'SPP:6h', 'SE:9h'], ['TX:51h', 'SPP:18h'], ['CA:36h', 'FL:9h']]
+  cold      spare 0.10 years with blackouts [2020, 2021, 2022] avg GWh 229 gas GW 272 cost 486.3 where [[], ['MISO:21h'], ['TX:24h', 'SPP:3h'], ['CA:9h']]
+  cold      spare 0.15 years with blackouts [2021] avg GWh 69 gas GW 311 cost 490.2 where [[], [], ['TX:18h'], []]
+  cold      spare 0.20 years with blackouts [2021] avg GWh 34 gas GW 351 cost 494.0 where [[], [], ['TX:9h'], []]
+  cold      spare 0.25 years with blackouts [2021] avg GWh 12 gas GW 391 cost 497.9 where [[], [], ['TX:6h'], []]
+  cold      spare 0.30 years with blackouts [2021] avg GWh 4 gas GW 430 cost 501.8 where [[], [], ['TX:3h'], []]
+  cold      spare 0.35 years with blackouts [] avg GWh 0 gas GW 470 cost 505.7 where [[], [], [], []]
+  cold      spare 0.40 years with blackouts [] avg GWh 0 gas GW 509 cost 509.5 where [[], [], [], []]
+  cold      spare 0.45 years with blackouts [] avg GWh 0 gas GW 549 cost 513.4 where [[], [], [], []]
+  cold      spare 0.50 years with blackouts [] avg GWh 0 gas GW 589 cost 517.3 where [[], [], [], []]
+  cold      spare 0.60 years with blackouts [] avg GWh 0 gas GW 668 cost 525.0 where [[], [], [], []]
+  cold      spare 0.70 years with blackouts [] avg GWh 0 gas GW 747 cost 532.8 where [[], [], [], []]
+  cold      spare 0.80 years with blackouts [] avg GWh 0 gas GW 826 cost 540.5 where [[], [], [], []]
+  cold      spare 1.00 years with blackouts [] avg GWh 0 gas GW 985 cost 556.0 where [[], [], [], []]
+== 100-hour batteries (costs at the twice-mid price)
+none       2019 first clean at spare,TX extra GW (0.05, 0.0) | 0:13 0.05:0 0.1:0 0.15:0 0.2:0 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+none       2020 first clean at spare,TX extra GW (0.05, 0.0) | 0:395 0.05:0 0.1:0 0.15:0 0.2:0 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+none       2021 first clean at spare,TX extra GW (0.2, 0.0) | 0:820 0.05:225 0.1:68 0.15:26 0.2:0 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+none       2022 first clean at spare,TX extra GW (0.1, 0.0) | 0:417 0.05:114 0.1:0 0.15:0 0.2:0 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+everyday   2019 first clean at spare,TX extra GW (0.1, 0.0) | 0:17 0.05:2 0.1:0 0.15:0 0.2:0 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+everyday   2020 first clean at spare,TX extra GW (0.05, 0.0) | 0:516 0.05:0 0.1:0 0.15:0 0.2:0 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+everyday   2021 first clean at spare,TX extra GW (0.25, 0.0) | 0:1046 0.05:462 0.1:91 0.15:43 0.2:9 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+everyday   2022 first clean at spare,TX extra GW (0.1, 0.0) | 0:455 0.05:134 0.1:0 0.15:0 0.2:0 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+cold       2019 first clean at spare,TX extra GW (0.1, 0.0) | 0:17 0.05:2 0.1:0 0.15:0 0.2:0 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+cold       2020 first clean at spare,TX extra GW (0.1, 0.0) | 0:882 0.05:240 0.1:0 0.15:0 0.2:0 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+cold       2021 first clean at spare,TX extra GW (0.35, 0.0) | 0:1898 0.05:950 0.1:534 0.15:124 0.2:62 0.25:29 0.3:4 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+cold       2022 first clean at spare,TX extra GW (0.15, 0.0) | 0:602 0.05:282 0.1:80 0.15:0 0.2:0 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+freeze     2021 first clean at spare,TX extra GW (0.7, 0.0) | 0:2339 0.05:1728 0.1:1379 0.15:970 0.2:617 0.25:487 0.3:302 0.35:194 0.4:125 0.45:78 0.5:54 0.6:15 0.7:0 0.8:0 1:0
+coldfreeze 2021 first clean at spare,TX extra GW (0.7, 0.0) | 0:2823 0.05:1950 0.1:1486 0.15:1163 0.2:759 0.25:463 0.3:282 0.35:194 0.4:125 0.45:78 0.5:54 0.6:15 0.7:0 0.8:0 1:0
+  none      spare 0.00 years with blackouts [2019, 2020, 2021, 2022] avg GWh 411 gas GW 184 cost 443.1 where [['NW:3h', 'SW:3h'], ['MISO:15h', 'PJM:6h', 'SPP:12h', 'SE:12h'], ['TX:48h', 'MISO:6h', 'PJM:6h', 'SPP:15h'], ['FL:24h']]
+  none      spare 0.05 years with blackouts [2021, 2022] avg GWh 85 gas GW 223 cost 446.9 where [[], [], ['TX:24h'], ['FL:9h']]
+  none      spare 0.10 years with blackouts [2021] avg GWh 17 gas GW 263 cost 450.8 where [[], [], ['TX:6h'], []]
+  none      spare 0.15 years with blackouts [2021] avg GWh 6 gas GW 303 cost 454.7 where [[], [], ['TX:6h'], []]
+  none      spare 0.20 years with blackouts [] avg GWh 0 gas GW 342 cost 458.6 where [[], [], [], []]
+  none      spare 0.25 years with blackouts [] avg GWh 0 gas GW 382 cost 462.4 where [[], [], [], []]
+  none      spare 0.30 years with blackouts [] avg GWh 0 gas GW 422 cost 466.3 where [[], [], [], []]
+  none      spare 0.35 years with blackouts [] avg GWh 0 gas GW 461 cost 470.2 where [[], [], [], []]
+  none      spare 0.40 years with blackouts [] avg GWh 0 gas GW 501 cost 474.1 where [[], [], [], []]
+  none      spare 0.45 years with blackouts [] avg GWh 0 gas GW 540 cost 477.9 where [[], [], [], []]
+  none      spare 0.50 years with blackouts [] avg GWh 0 gas GW 580 cost 481.8 where [[], [], [], []]
+  none      spare 0.60 years with blackouts [] avg GWh 0 gas GW 659 cost 489.5 where [[], [], [], []]
+  none      spare 0.70 years with blackouts [] avg GWh 0 gas GW 739 cost 497.3 where [[], [], [], []]
+  none      spare 0.80 years with blackouts [] avg GWh 0 gas GW 818 cost 505.0 where [[], [], [], []]
+  none      spare 1.00 years with blackouts [] avg GWh 0 gas GW 976 cost 520.5 where [[], [], [], []]
+  everyday  spare 0.00 years with blackouts [2019, 2020, 2021, 2022] avg GWh 509 gas GW 184 cost 443.1 where [['NW:9h', 'SW:6h'], ['MISO:24h', 'PJM:9h', 'SPP:15h', 'SE:15h'], ['TX:54h', 'MISO:3h', 'PJM:6h', 'SPP:33h'], ['FL:33h']]
+  everyday  spare 0.05 years with blackouts [2019, 2021, 2022] avg GWh 150 gas GW 223 cost 446.9 where [['NW:3h', 'SW:3h'], [], ['TX:36h'], ['FL:9h']]
+  everyday  spare 0.10 years with blackouts [2021] avg GWh 23 gas GW 263 cost 450.8 where [[], [], ['TX:9h'], []]
+  everyday  spare 0.15 years with blackouts [2021] avg GWh 11 gas GW 303 cost 454.7 where [[], [], ['TX:6h'], []]
+  everyday  spare 0.20 years with blackouts [2021] avg GWh 2 gas GW 342 cost 458.6 where [[], [], ['TX:3h'], []]
+  everyday  spare 0.25 years with blackouts [] avg GWh 0 gas GW 382 cost 462.4 where [[], [], [], []]
+  everyday  spare 0.30 years with blackouts [] avg GWh 0 gas GW 422 cost 466.3 where [[], [], [], []]
+  everyday  spare 0.35 years with blackouts [] avg GWh 0 gas GW 461 cost 470.2 where [[], [], [], []]
+  everyday  spare 0.40 years with blackouts [] avg GWh 0 gas GW 501 cost 474.1 where [[], [], [], []]
+  everyday  spare 0.45 years with blackouts [] avg GWh 0 gas GW 540 cost 477.9 where [[], [], [], []]
+  everyday  spare 0.50 years with blackouts [] avg GWh 0 gas GW 580 cost 481.8 where [[], [], [], []]
+  everyday  spare 0.60 years with blackouts [] avg GWh 0 gas GW 659 cost 489.5 where [[], [], [], []]
+  everyday  spare 0.70 years with blackouts [] avg GWh 0 gas GW 739 cost 497.3 where [[], [], [], []]
+  everyday  spare 0.80 years with blackouts [] avg GWh 0 gas GW 818 cost 505.0 where [[], [], [], []]
+  everyday  spare 1.00 years with blackouts [] avg GWh 0 gas GW 976 cost 520.5 where [[], [], [], []]
+  cold      spare 0.00 years with blackouts [2019, 2020, 2021, 2022] avg GWh 850 gas GW 184 cost 443.1 where [['NW:6h', 'SW:6h'], ['MISO:27h', 'PJM:9h', 'SPP:12h', 'SE:15h'], ['TX:90h', 'MISO:6h', 'PJM:6h', 'SPP:57h'], ['PJM:3h', 'SPP:3h', 'FL:36h']]
+  cold      spare 0.05 years with blackouts [2019, 2020, 2021, 2022] avg GWh 368 gas GW 223 cost 446.9 where [['NW:3h', 'SW:3h'], ['MISO:15h', 'PJM:6h', 'SPP:15h', 'SE:9h'], ['TX:60h', 'SPP:3h'], ['FL:18h']]
+  cold      spare 0.10 years with blackouts [2021, 2022] avg GWh 153 gas GW 263 cost 450.8 where [[], [], ['TX:42h'], ['FL:9h']]
+  cold      spare 0.15 years with blackouts [2021] avg GWh 31 gas GW 303 cost 454.7 where [[], [], ['TX:21h'], []]
+  cold      spare 0.20 years with blackouts [2021] avg GWh 16 gas GW 342 cost 458.6 where [[], [], ['TX:6h'], []]
+  cold      spare 0.25 years with blackouts [2021] avg GWh 7 gas GW 382 cost 462.4 where [[], [], ['TX:9h'], []]
+  cold      spare 0.30 years with blackouts [2021] avg GWh 1 gas GW 422 cost 466.3 where [[], [], ['TX:3h'], []]
+  cold      spare 0.35 years with blackouts [] avg GWh 0 gas GW 461 cost 470.2 where [[], [], [], []]
+  cold      spare 0.40 years with blackouts [] avg GWh 0 gas GW 501 cost 474.1 where [[], [], [], []]
+  cold      spare 0.45 years with blackouts [] avg GWh 0 gas GW 540 cost 477.9 where [[], [], [], []]
+  cold      spare 0.50 years with blackouts [] avg GWh 0 gas GW 580 cost 481.8 where [[], [], [], []]
+  cold      spare 0.60 years with blackouts [] avg GWh 0 gas GW 659 cost 489.5 where [[], [], [], []]
+  cold      spare 0.70 years with blackouts [] avg GWh 0 gas GW 739 cost 497.3 where [[], [], [], []]
+  cold      spare 0.80 years with blackouts [] avg GWh 0 gas GW 818 cost 505.0 where [[], [], [], []]
+  cold      spare 1.00 years with blackouts [] avg GWh 0 gas GW 976 cost 520.5 where [[], [], [], []]
+== 4-hour batteries, with the Texas to Southeast line
+none       2019 first clean at spare,TX extra GW (0.05, 0.0) | 0:329 0.05:0 0.1:0 0.15:0 0.2:0 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+none       2020 first clean at spare,TX extra GW (0.1, 0.0) | 0:831 0.05:24 0.1:0 0.15:0 0.2:0 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+none       2021 first clean at spare,TX extra GW (0.3, 0.0) | 0:897 0.05:317 0.1:113 0.15:71 0.2:34 0.25:6 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+none       2022 first clean at spare,TX extra GW (0.1, 0.0) | 0:545 0.05:198 0.1:0 0.15:0 0.2:0 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+everyday   2019 first clean at spare,TX extra GW (0.05, 0.0) | 0:466 0.05:0 0.1:0 0.15:0 0.2:0 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+everyday   2020 first clean at spare,TX extra GW (0.1, 0.0) | 0:1023 0.05:198 0.1:0 0.15:0 0.2:0 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+everyday   2021 first clean at spare,TX extra GW (0.3, 0.0) | 0:1180 0.05:392 0.1:134 0.15:84 0.2:45 0.25:18 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+everyday   2022 first clean at spare,TX extra GW (0.15, 0.0) | 0:601 0.05:233 0.1:23 0.15:0 0.2:0 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+cold       2019 first clean at spare,TX extra GW (0.1, 0.0) | 0:1010 0.05:72 0.1:0 0.15:0 0.2:0 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+cold       2020 first clean at spare,TX extra GW (0.15, 0.0) | 0:1718 0.05:743 0.1:108 0.15:0 0.2:0 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+cold       2021 first clean at spare,TX extra GW (0.4, 0.0) | 0:2526 0.05:924 0.1:372 0.15:159 0.2:91 0.25:58 0.3:31 0.35:8 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+cold       2022 first clean at spare,TX extra GW (0.15, 0.0) | 0:684 0.05:321 0.1:23 0.15:0 0.2:0 0.25:0 0.3:0 0.35:0 0.4:0 0.45:0 0.5:0 0.6:0 0.7:0 0.8:0 1:0
+freeze     2021 first clean at spare,TX extra GW (0.7, 0.0) | 0:1701 0.05:714 0.1:460 0.15:379 0.2:308 0.25:241 0.3:182 0.35:127 0.4:101 0.45:80 0.5:59 0.6:26 0.7:0 0.8:0 1:0
+coldfreeze 2021 first clean at spare,TX extra GW (0.7, 0.0) | 0:2964 0.05:1296 0.1:608 0.15:406 0.2:308 0.25:241 0.3:182 0.35:127 0.4:101 0.45:80 0.5:59 0.6:26 0.7:0 0.8:0 1:0
+  none      spare 0.00 years with blackouts [2019, 2020, 2021, 2022] avg GWh 650 gas GW 177 cost 460.5 where [['NY:9h', 'NW:54h', 'SW:27h'], ['MISO:27h', 'PJM:15h'], ['TX:48h', 'SPP:45h'], ['CA:57h', 'FL:9h']]
+  none      spare 0.05 years with blackouts [2020, 2021, 2022] avg GWh 135 gas GW 216 cost 464.4 where [[], ['MISO:6h'], ['TX:27h', 'SPP:6h'], ['CA:27h']]
+  none      spare 0.10 years with blackouts [2021] avg GWh 28 gas GW 256 cost 468.2 where [[], [], ['TX:9h'], []]
+  none      spare 0.15 years with blackouts [2021] avg GWh 18 gas GW 296 cost 472.1 where [[], [], ['TX:9h'], []]
+  none      spare 0.20 years with blackouts [2021] avg GWh 9 gas GW 335 cost 476.0 where [[], [], ['TX:3h'], []]
+  none      spare 0.25 years with blackouts [2021] avg GWh 2 gas GW 375 cost 479.9 where [[], [], ['TX:3h'], []]
+  none      spare 0.30 years with blackouts [] avg GWh 0 gas GW 415 cost 483.7 where [[], [], [], []]
+  none      spare 0.35 years with blackouts [] avg GWh 0 gas GW 454 cost 487.6 where [[], [], [], []]
+  none      spare 0.40 years with blackouts [] avg GWh 0 gas GW 494 cost 491.5 where [[], [], [], []]
+  none      spare 0.45 years with blackouts [] avg GWh 0 gas GW 534 cost 495.4 where [[], [], [], []]
+  none      spare 0.50 years with blackouts [] avg GWh 0 gas GW 573 cost 499.2 where [[], [], [], []]
+  none      spare 0.60 years with blackouts [] avg GWh 0 gas GW 652 cost 507.0 where [[], [], [], []]
+  none      spare 0.70 years with blackouts [] avg GWh 0 gas GW 732 cost 514.7 where [[], [], [], []]
+  none      spare 0.80 years with blackouts [] avg GWh 0 gas GW 811 cost 522.5 where [[], [], [], []]
+  none      spare 1.00 years with blackouts [] avg GWh 0 gas GW 969 cost 538.0 where [[], [], [], []]
+  everyday  spare 0.00 years with blackouts [2019, 2020, 2021, 2022] avg GWh 818 gas GW 177 cost 460.5 where [['NY:9h', 'NW:66h', 'SW:33h'], ['MISO:30h', 'PJM:24h'], ['TX:69h', 'SPP:54h'], ['CA:51h', 'FL:12h']]
+  everyday  spare 0.05 years with blackouts [2020, 2021, 2022] avg GWh 206 gas GW 216 cost 464.4 where [[], ['MISO:15h'], ['TX:21h', 'SPP:6h'], ['CA:39h']]
+  everyday  spare 0.10 years with blackouts [2021, 2022] avg GWh 39 gas GW 256 cost 468.2 where [[], [], ['TX:12h'], ['CA:9h']]
+  everyday  spare 0.15 years with blackouts [2021] avg GWh 21 gas GW 296 cost 472.1 where [[], [], ['TX:9h'], []]
+  everyday  spare 0.20 years with blackouts [2021] avg GWh 11 gas GW 335 cost 476.0 where [[], [], ['TX:3h'], []]
+  everyday  spare 0.25 years with blackouts [2021] avg GWh 4 gas GW 375 cost 479.9 where [[], [], ['TX:3h'], []]
+  everyday  spare 0.30 years with blackouts [] avg GWh 0 gas GW 415 cost 483.7 where [[], [], [], []]
+  everyday  spare 0.35 years with blackouts [] avg GWh 0 gas GW 454 cost 487.6 where [[], [], [], []]
+  everyday  spare 0.40 years with blackouts [] avg GWh 0 gas GW 494 cost 491.5 where [[], [], [], []]
+  everyday  spare 0.45 years with blackouts [] avg GWh 0 gas GW 534 cost 495.4 where [[], [], [], []]
+  everyday  spare 0.50 years with blackouts [] avg GWh 0 gas GW 573 cost 499.2 where [[], [], [], []]
+  everyday  spare 0.60 years with blackouts [] avg GWh 0 gas GW 652 cost 507.0 where [[], [], [], []]
+  everyday  spare 0.70 years with blackouts [] avg GWh 0 gas GW 732 cost 514.7 where [[], [], [], []]
+  everyday  spare 0.80 years with blackouts [] avg GWh 0 gas GW 811 cost 522.5 where [[], [], [], []]
+  everyday  spare 1.00 years with blackouts [] avg GWh 0 gas GW 969 cost 538.0 where [[], [], [], []]
+  cold      spare 0.00 years with blackouts [2019, 2020, 2021, 2022] avg GWh 1484 gas GW 177 cost 460.5 where [['NY:9h', 'CA:39h', 'NW:129h', 'SW:36h', 'FL:3h'], ['MISO:33h', 'NE:3h', 'PJM:42h', 'SPP:12h'], ['TX:96h', 'MISO:3h', 'NE:12h', 'NY:12h', 'SPP:99h', 'NW:3h', 'SE:3h'], ['CA:57h', 'FL:18h']]
+  cold      spare 0.05 years with blackouts [2019, 2020, 2021, 2022] avg GWh 515 gas GW 216 cost 464.4 where [['NW:15h'], ['MISO:24h', 'PJM:9h'], ['TX:60h', 'SPP:24h'], ['CA:45h', 'FL:9h']]
+  cold      spare 0.10 years with blackouts [2020, 2021, 2022] avg GWh 126 gas GW 256 cost 468.2 where [[], ['MISO:12h'], ['TX:24h', 'SPP:6h'], ['CA:9h']]
+  cold      spare 0.15 years with blackouts [2021] avg GWh 40 gas GW 296 cost 472.1 where [[], [], ['TX:15h'], []]
+  cold      spare 0.20 years with blackouts [2021] avg GWh 23 gas GW 335 cost 476.0 where [[], [], ['TX:9h'], []]
+  cold      spare 0.25 years with blackouts [2021] avg GWh 14 gas GW 375 cost 479.9 where [[], [], ['TX:9h'], []]
+  cold      spare 0.30 years with blackouts [2021] avg GWh 8 gas GW 415 cost 483.7 where [[], [], ['TX:3h'], []]
+  cold      spare 0.35 years with blackouts [2021] avg GWh 2 gas GW 454 cost 487.6 where [[], [], ['TX:3h'], []]
+  cold      spare 0.40 years with blackouts [] avg GWh 0 gas GW 494 cost 491.5 where [[], [], [], []]
+  cold      spare 0.45 years with blackouts [] avg GWh 0 gas GW 534 cost 495.4 where [[], [], [], []]
+  cold      spare 0.50 years with blackouts [] avg GWh 0 gas GW 573 cost 499.2 where [[], [], [], []]
+  cold      spare 0.60 years with blackouts [] avg GWh 0 gas GW 652 cost 507.0 where [[], [], [], []]
+  cold      spare 0.70 years with blackouts [] avg GWh 0 gas GW 732 cost 514.7 where [[], [], [], []]
+  cold      spare 0.80 years with blackouts [] avg GWh 0 gas GW 811 cost 522.5 where [[], [], [], []]
+  cold      spare 1.00 years with blackouts [] avg GWh 0 gas GW 969 cost 538.0 where [[], [], [], []]
+== 4-hour batteries, extra gas plants in Texas only
+freeze     2021 first clean at spare,TX extra GW (0.1, 60.0) | 0.1:1090 0.1+5:893 0.1+10:722 0.1+15:582 0.1+20:480 0.1+25:381 0.1+30:287 0.1+35:193 0.1+40:99 0.1+45:52 0.1+50:30 0.1+55:7 0.1+60:0 0.1+70:0 0.1+80:0
+freeze     2021 first clean at spare,TX extra GW (0.15, 55.0) | 0.15:906 0.15+5:732 0.15+10:589 0.15+15:487 0.15+20:387 0.15+25:293 0.15+30:199 0.15+35:105 0.15+40:54 0.15+45:31 0.15+50:8 0.15+55:0 0.15+60:0 0.15+70:0 0.15+80:0
+freeze     2021 first clean at spare,TX extra GW (0.2, 50.0) | 0.2:742 0.2+5:596 0.2+10:493 0.2+15:393 0.2+20:299 0.2+25:205 0.2+30:111 0.2+35:56 0.2+40:32 0.2+45:10 0.2+50:0 0.2+55:0 0.2+60:0 0.2+70:0 0.2+80:0
+coldfreeze 2021 first clean at spare,TX extra GW None | 0.1:1123 0.1+5:908 0.1+10:736 0.1+15:597 0.1+20:495 0.1+25:396 0.1+30:301 0.1+35:207 0.1+40:113 0.1+45:66 0.1+50:44 0.1+55:21 0.1+60:14 0.1+70:14 0.1+80:14
+coldfreeze 2021 first clean at spare,TX extra GW (0.15, 55.0) | 0.15:906 0.15+5:732 0.15+10:589 0.15+15:487 0.15+20:387 0.15+25:293 0.15+30:199 0.15+35:105 0.15+40:54 0.15+45:31 0.15+50:8 0.15+55:0 0.15+60:0 0.15+70:0 0.15+80:0
+coldfreeze 2021 first clean at spare,TX extra GW (0.2, 50.0) | 0.2:742 0.2+5:596 0.2+10:493 0.2+15:393 0.2+20:299 0.2+25:205 0.2+30:111 0.2+35:56 0.2+40:32 0.2+45:10 0.2+50:0 0.2+55:0 0.2+60:0 0.2+70:0 0.2+80:0
+== the same, with the line
+freeze     2021 first clean at spare,TX extra GW (0.1, 60.0) | 0.1:460 0.1+5:374 0.1+10:299 0.1+15:228 0.1+20:167 0.1+25:115 0.1+30:92 0.1+35:70 0.1+40:48 0.1+45:32 0.1+50:17 0.1+55:2 0.1+60:0 0.1+70:0 0.1+80:0
+freeze     2021 first clean at spare,TX extra GW (0.15, 55.0) | 0.15:379 0.15+5:304 0.15+10:232 0.15+15:171 0.15+20:116 0.15+25:94 0.15+30:72 0.15+35:49 0.15+40:33 0.15+45:18 0.15+50:3 0.15+55:0 0.15+60:0 0.15+70:0 0.15+80:0
+coldfreeze 2021 first clean at spare,TX extra GW None | 0.1:608 0.1+5:522 0.1+10:447 0.1+15:376 0.1+20:313 0.1+25:253 0.1+30:193 0.1+35:133 0.1+40:73 0.1+45:50 0.1+50:35 0.1+55:20 0.1+60:19 0.1+70:19 0.1+80:19
+coldfreeze 2021 first clean at spare,TX extra GW (0.15, 55.0) | 0.15:406 0.15+5:331 0.15+10:259 0.15+15:196 0.15+20:137 0.15+25:94 0.15+30:72 0.15+35:49 0.15+40:33 0.15+45:18 0.15+50:3 0.15+55:0 0.15+60:0 0.15+70:0 0.15+80:0
